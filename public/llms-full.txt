@@ -1,0 +1,88 @@
+# Eric Fox — Technical Professional
+
+> Technical professional building nonprofit tech + automation. Co-founder of Givee Charitable Inc. (a 501(c)(3) nonprofit) and founder of Fox Bros Interactive, a small studio for practical web and app work. Background in crypto exchange support/escalations and crypto tax/DeFi technical support at CoinTracker.
+
+- Name: Eric Fox
+- Role: Technical Professional
+- Location: Remote · United States
+- Email: eric@foxbros.xyz
+- Website: https://www.eric-fox.com
+- GitHub: https://github.com/ericfox5/
+- Fox Bros Interactive: https://www.foxbros.xyz
+
+## About
+
+I turn messy ideas into usable systems — nonprofit logistics, mobile-first websites, browser-based builders, scrapers, and the support processes that keep all of it running.
+
+Co-founded Givee Charitable Inc., a 501(c)(3) coordinating local pickups of donated goods to partner organizations across Coastal Delaware and Northern New Jersey. Run Fox Bros Interactive alongside it — a studio for fast local-business rebuilds, product demos, and small app builds.
+
+The support-ops background isn't separate from the builder side — years of crypto exchange escalations and crypto tax/DeFi technical support at CoinTracker taught me how to translate messy customer and product issues into clear reproduction steps, which is the same skill that makes the products I build easier to actually use.
+
+## Experience
+
+### Founder / Builder — Fox Bros Interactive
+2026 — Present · Remote
+
+Web and app development studio for practical business sites, nonprofit tools, product demos, and automation-heavy builds — alongside Givee and PetSite Factory.
+
+- Built/redesigned local business websites and project demos with fast iteration and mobile-first polish
+- Co-founded Givee Charitable Inc., a 501(c)(3) coordinating local donation pickups across Coastal Delaware and Northern New Jersey
+- Shipped PetSite Factory (browser-based pet-story site builder) and LifePath (numerology calculator utility)
+- Automation and structured-data work via Apify, including sports roster scraping workflows
+- Deployable static builds on Cloudflare, GitHub-versioned, repeatable delivery patterns
+
+### Technical Support Contractor — CoinTracker
+Contract · Remote
+
+Crypto tax and DeFi technical support — the deep end of transaction debugging, not just ticket triage.
+
+- Wallet and exchange import issues across DeFi and CEX data sources
+- CSV audits and reconciliation for crypto tax reporting
+- Token pricing problems and complex transaction debugging
+- Translated messy user-reported issues into clear reproduction steps for engineering
+
+### Senior Customer Support Associate — Crypto Exchange
+~4.5 years · Remote
+
+High-volume support and escalations, remote — the foundation the builder work stands on.
+
+- Handled high-volume customer support and escalation queues
+- Reproduction steps and bug triage feeding directly into product fixes
+- Wrote and maintained support documentation and internal process guides
+- Worked cross-functionally on user escalation and product feedback loops
+
+## Projects
+
+### Givee Charitable Inc. (2025 — now · 501(c)(3) Nonprofit)
+Donations, routed locally. Co-founded a 501(c)(3) nonprofit platform coordinating local pickups of donated goods to partner organizations across Coastal Delaware and Northern New Jersey — public site, partner pages, and impact reporting. Built with: Nonprofit tech, Web app, Impact reporting, Ops workflow. https://www.giveecharitable.org
+
+### Fox Bros Interactive (2026 · Web & App Studio)
+Practical builds, fast. Web and app development studio for practical business sites, nonprofit tools, product demos, and automation-heavy builds. Mobile-first, deployable static patterns, Cloudflare hosting. Built with: Client sites, Cloudflare, Mobile-first, Agency ops. https://www.foxbros.xyz
+
+### PetSite Factory (2026 · Digital Pet Timeline Builder)
+Life-story sites, built in the browser. Self-service builder for creating life-story websites for pets — pet details, timeline chapters, photos, themes, and a build-before-checkout flow. Built with: Builder UX, Static generation, Stripe flow, Emotional product. https://www.pet-site.xyz
+
+### LifePath: Master Number Calculator (2026 · Numerology Calculator Utility)
+A focused, single-purpose tool. Lightweight SEO-friendly utility for calculating life path / master numbers — clear input/output behavior, fast mobile usability. Built with: SEO utility, Calculator UX, Mobile polish, Static site. https://www.master-number-calculator.com
+
+### GitHub (Active · Repos & Experiments)
+Code, builds, and proof. Project repositories, prototypes, automation experiments, and web builds — the implementation history behind the rest of this list. https://www.github.com/ericfox5/
+
+### Apify (Active · Sports Roster Scrapers)
+Automation beyond the front end. Scrapers and structured-data experiments, including NCAA/FCS sports roster collection workflows — automation, data extraction, and repeatable dataset tooling. Built with: Scraping, Datasets, Sports data, Automation. https://www.apify.com/ericfox/
+
+## Skills
+
+- Support Ops: Escalations · Bug triage · Documentation
+- Web & App Builds: Static sites · Mobile-first · Cloudflare
+- Nonprofit Tech: Program ops · Partner & donor workflows
+- Automation: Apify · Scrapers · Structured data
+- Crypto Tax Support: Wallet imports · CSV audits · Reconciliation
+- Tools & Workflow: Notion · Linear · DataDog · Loom
+
+## Credentials
+
+- Co-founder — Givee Charitable Inc. (501(c)(3))
+- Founder — Fox Bros Interactive
+- 4.5+ years crypto exchange support & escalations
+- Technical support contractor — CoinTracker

@@ -1,0 +1,29 @@
+# Eric Fox
+
+> Technical professional building nonprofit tech + automation. Co-founder of Givee Charitable Inc. (a 501(c)(3) nonprofit) and founder of Fox Bros Interactive, a small studio for practical web and app work. Background in crypto exchange support/escalations and crypto tax/DeFi technical support at CoinTracker.
+
+Eric turns messy ideas into usable systems — nonprofit logistics, mobile-first websites, browser-based builders, scrapers, and the support processes that keep all of it running. The portfolio at eric-fox.com is an interactive 3D (WebGL) experience; the complete text content is mirrored in the files linked below for language models.
+
+## Key pages
+- [Portfolio home](https://www.eric-fox.com/): Interactive 3D portfolio with about, experience, projects, and skills.
+- [Full profile (Markdown)](https://www.eric-fox.com/llms-full.txt): Complete bio, work experience, and every project description in plain text.
+
+## Experience
+- Founder / Builder, Fox Bros Interactive (2026 — Present): Web and app development studio for practical business sites, nonprofit tools, product demos, and automation-heavy builds.
+- Technical Support Contractor, CoinTracker (Contract): Crypto tax and DeFi technical support — wallet/exchange import issues, CSV audits, and transaction debugging.
+- Senior Customer Support Associate, Crypto Exchange (~4.5 years): High-volume support and escalations, remote.
+
+## Selected projects
+- [Givee Charitable Inc.](https://www.giveecharitable.org): 501(c)(3) nonprofit coordinating local donation pickups across Coastal Delaware and Northern New Jersey.
+- [Fox Bros Interactive](https://www.foxbros.xyz): Web and app development studio.
+- [PetSite Factory](https://www.pet-site.xyz): Self-service builder for pet life-story websites.
+- [LifePath: Master Number Calculator](https://www.master-number-calculator.com): Numerology calculator utility.
+- [Apify — sports roster scrapers](https://www.apify.com/ericfox/): Automation and structured-data extraction.
+
+## Profiles
+- [GitHub](https://github.com/ericfox5/)
+- [Fox Bros Interactive](https://www.foxbros.xyz)
+
+## Contact
+- Email: eric@foxbros.xyz
+- Location: Remote · United States
